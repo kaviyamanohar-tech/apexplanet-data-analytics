@@ -36,6 +36,6 @@ Perform data cleaning and Exploratory Data Analysis(EDA) on the Superstore datas
 ---
 
 ## Author
-Subha Harini T S
+Kaviya M
 
 Data Analytics Intern – ApexPlanet Software Pvt. Ltd.
